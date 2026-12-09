@@ -9,6 +9,9 @@ DirectoryIndex hoormand.php index.html index.php
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
+# دامنهٔ قدیمی ramtinai.com به hoormandapp.ir
+RewriteCond %{HTTP_HOST} ^(www\.)?ramtinai\.com$ [NC]
+RewriteRule ^ https://hoormandapp.ir%{REQUEST_URI} [L,R=301]
 
 # همیشه https
 RewriteCond %{HTTPS} !=on
@@ -29,6 +32,11 @@ RewriteRule ^hoormand\.php$ / [L,R=301]
   Require all denied
 </FilesMatch>
 <FilesMatch "^\.(htaccess|htpasswd|user\.ini|env)$">
+  Require all denied
+</FilesMatch>
+
+# نسخه‌های پشتیبان از بیرون باز نشود
+<FilesMatch "\.bak-">
   Require all denied
 </FilesMatch>
 
