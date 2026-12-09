@@ -123,7 +123,7 @@ const add = (text, href, primary) => {
   if (/^https?:/.test(href)) { a.target = '_blank'; a.rel = 'noopener'; }
   row.append(a);
 };
-const phoneText = CONTACT.phone ? faDigits(CONTACT.phone) : '';   // the extension is not dialled or shown: only the main number
+const phoneText = CONTACT.phone ? (CONTACT.phone === '03133920' ? '۰۳۱ ۳۳ ۹۲۰' : faDigits(CONTACT.phone)) : '';   // the extension is not dialled or shown: only the main number
 if (CONTACT.demoUrl) add('ورود به نمایش آزمایشی', CONTACT.demoUrl, true);
 if (CONTACT.phone) add('تماس: ' + phoneText, 'tel:' + CONTACT.phone, !CONTACT.demoUrl);
 if (CONTACT.telegram) add('تلگرام', CONTACT.telegram, false);
