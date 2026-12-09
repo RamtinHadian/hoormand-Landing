@@ -1,6 +1,6 @@
 # ===== هورمند: لندینگ امن و سریع (Apache / cPanel / LiteSpeed) =====
 AddDefaultCharset UTF-8
-AddCharset UTF-8 .css .js .html .php .xml .txt
+AddCharset UTF-8 .css .js .html .php .xml .txt .vcf
 Options -Indexes -MultiViews
 ServerSignature Off
 
@@ -51,4 +51,5 @@ RewriteRule ^ - [F]
   ExpiresByType application/javascript "access plus 1 month"
 </IfModule>
 AddType font/woff2 .woff2
+AddType text/vcard .vcf
 AddType image/webp .webp

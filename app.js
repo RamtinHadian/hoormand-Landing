@@ -2,7 +2,7 @@
 
 // راه‌های تماس؛ هر کدام که خالی باشد در صفحه نشان داده نمی‌شود.
 const CONTACT = window.HOORMAND_CONTACT || {   // on the server these come from config.php
-  demoUrl: 'https://demo.ramtinai.com', phone: '03133920', phoneExt: '500', telegram: '',
+  demoUrl: 'https://crm.hoormandapp.ir', phone: '03133920', phoneExt: '500', telegram: '',
 };
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;

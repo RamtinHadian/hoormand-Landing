@@ -41,4 +41,4 @@ Allow: /
 User-agent: YouBot
 Allow: /
 
-Sitemap: https://ramtinai.com/sitemap.xml
+Sitemap: https://hoormandapp.ir/sitemap.xml
