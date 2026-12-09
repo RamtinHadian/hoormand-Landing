@@ -4,7 +4,7 @@
 if (!defined('HOORMAND')) { http_response_code(403); exit; }
 
 return [
-    'demoUrl'  => 'https://demo.ramtinai.com',   // نشانی نمایش آزمایشی
+    'demoUrl'  => 'https://crm.hoormandapp.ir',   // نشانی نمایش آزمایشی
     'phone'    => '03133920',                     // شمارهٔ تلفن
     'phoneExt' => '500',                          // داخلی
     'telegram' => '',                             // مثلاً https://t.me/نام_کاربری
