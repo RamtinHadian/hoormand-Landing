@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7YF8Q7FRXG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7YF8Q7FRXG');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پاپ‌آپ تماس تلفنی مشتری در CRM با Issabel و Asterisk | هورمند</title>
+<meta name="description" content="هنگام زنگ خوردن تلفن، نام مشتری، فرصت‌های فروش، آخرین قیمت‌ها و گفت‌وگوها و مانده حساب سپیدار روی صفحه می‌آید. اتصال به تلفن‌خانهٔ Issabel/Asterisk با AMI، ثبت سابقهٔ تماس، تماس خروجی و تبدیل مکالمه به متن. نصب روی سرور خود شما.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://hoormandapp.ir/popup-tamas.html">
+<link rel="icon" href="img/mark.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fa-IR","mainEntity":[{"@type":"Question","name":"پاپ‌آپ تماس هورمند با چه تلفن‌خانه‌ای کار می‌کند؟","acceptedAnswer":{"@type":"Answer","text":"با Issabel و Asterisk از طریق AMI. تلفن‌خانه‌ای که AMI بدهد (حتی ابری) شرط اتصال را دارد؛ تلفن‌خانه‌های بدون AMI مثل 3CX پشتیبانی نمی‌شوند. FreePBX در مستندات ما ذکر نشده است."}},{"@type":"Question","name":"آیا هورمند مکالمه را ضبط می‌کند؟","acceptedAnswer":{"@type":"Answer","text":"نه. ضبط با تلفن‌خانه است و فایل برای تبدیل به متن به هورمند می‌رسد."}},{"@type":"Question","name":"آیا پاپ‌آپ روی موبایل می‌آید؟","acceptedAnswer":{"@type":"Answer","text":"در وب‌اپ هورمند بله؛ اپلیکیشن بومی موبایل نداریم."}},{"@type":"Question","name":"اگر شماره در مشتری‌ها نباشد چه می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"شماره نشان داده می‌شود با دکمهٔ ذخیره به‌عنوان مشتری؛ مشتری خودکار ساخته نمی‌شود."}},{"@type":"Question","name":"چه کسی پاپ‌آپ را می‌بیند؟","acceptedAnswer":{"@type":"Answer","text":"صاحب همان شمارهٔ داخلی، و کاربرانی که حق دیدن همهٔ تماس‌ها دارند."}},{"@type":"Question","name":"مانده حساب مشتری هم نمایش داده می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"بله، اگر هورمند به سپیدار وصل باشد: بدهکار قرمز و بدون‌بدهی سبز."}}]}</script>
+<style>
+@font-face{font-family:V;src:url(fonts/Vazirmatn-Regular.woff2);font-weight:400}
+@font-face{font-family:V;src:url(fonts/Vazirmatn-Bold.woff2);font-weight:700}
+body{margin:0;background:#0b0820;color:#e8e6f5;font-family:V,Tahoma,sans-serif;line-height:2}
+.w{max-width:820px;margin:0 auto;padding:28px 18px 60px}
+a{color:#9db6ff} h1{font-size:28px;margin:10px 0 6px} h2{font-size:21px;margin:34px 0 4px;color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center}
+p,li{color:#cfcbe8} ol,ul{padding-inline-start:22px} li{margin:6px 0}
+.box{background:#15112e;border:1px solid #2b2556;border-radius:14px;padding:6px 18px;margin:14px 0}
+.warn{border-color:#7a5a1f;background:#1f1a0e}
+.tb{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}.tb th,.tb td{border:1px solid #2b2556;padding:8px 12px;text-align:right;vertical-align:top}.tb th{background:#15112e;color:#fff}.tb td:first-child{font-weight:700;white-space:nowrap;color:#fff}h3{font-size:17px;margin:18px 0 0;color:#fff}
+.w p{text-align:justify}.w .cta{text-align:center}
+.ck{list-style:none;padding:0}.ck li{padding-inline-start:30px;position:relative}.ck li{padding-inline-start:0}.ck .mk{color:#5ee6a8;margin-inline-end:6px}
+.legal{font-size:14px;color:#a9a4cc;border-top:1px solid #2b2556;margin-top:40px;padding-top:12px}
+.cta{display:inline-block;margin-top:18px;padding:10px 22px;border-radius:12px;background:#3b6bff;color:#fff;text-decoration:none;font-weight:700}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://hoormandapp.ir/#org","description":"داده‌پرداز هورمند، تأسیس ۱۳۸۷، اکوسیستم هوش مصنوعی تخصصی فروش است.","foundingDate":"2008","name":"هورمند","url":"https://hoormandapp.ir/","logo":"https://hoormandapp.ir/img/mark.png","contactPoint":{"@type":"ContactPoint","telephone":"+98-31-33920","contactType":"sales","availableLanguage":"fa"},"founder":{"@type":"Person","name":"رامتین هادیان","jobTitle":"مدیرعامل","memberOf":{"@type":"ProgramMembership","name":"عضو وابستهٔ انجمن ملی هوش مصنوعی ایران","startDate":"2026-12-07","hostingOrganization":{"@type":"Organization","name":"انجمن ملی هوش مصنوعی ایران","url":"https://iranaiai.ir/"}}}}</script>
+</head>
+<body><div class="w">
+<div class="top"><a href="https://hoormandapp.ir/">← هورمند</a><a href="https://hoormandapp.ir/faq.html">پرسش و پاسخ</a></div>
+<h1>پاپ‌آپ تماس تلفنی در هورمند</h1>
+<p>هنگام زنگ خوردن تلفن، هورمند مشتری را از روی شماره می‌شناسد و پاپ‌آپی با نام مشتری، فرصت‌های باز فروش، آخرین قیمت‌های داده‌شده، آخرین گفت‌وگوها و مانده حساب سپیدار نشان می‌دهد. این امکان برای تلفن‌خانهٔ Issabel و Asterisk نوشته شده و از طریق AMI وصل می‌شود. هورمند خودش مکالمه را ضبط نمی‌کند؛ ضبط با تلفن‌خانه است. نیازهای ویژه، مثل تلفن‌خانه‌های بدون AMI، با سفارشی‌سازی برای کسب‌وکار شما بررسی می‌شود.</p>
+
+<h2>چه چیزی همین الان آماده است</h2>
+<table class="tb">
+<thead><tr><th>امکان</th><th>در هورمند</th></tr></thead>
+<tbody>
+<tr><td>اتصال به تلفن‌خانه</td><td>Issabel و Asterisk از طریق AMI؛ کانال‌های PJSIP، SIP و IAX2 شناخته می‌شوند. هر تلفن‌خانه‌ای (حتی ابری) که AMI بدهد، شرط اتصال را دارد</td></tr>
+<tr><td>نمایش پاپ‌آپ</td><td>داخل صفحهٔ هورمند در مرورگر، با صدا و اعلان دسکتاپ؛ صفحهٔ هورمند باید باز باشد. در گوشی هم از طریق وب‌اپ هورمند می‌آید (اپلیکیشن بومی نیست)</td></tr>
+<tr><td>محتوای پاپ‌آپ</td><td>نام مشتری با نام شرکت و نمایندهٔ همان شماره، شماره، داخلی، نوع مخاطب (مشتری، تأمین‌کننده، همکار، نماینده، دفتر تلفن)، فرصت‌های باز فروش، سه قیمت آخر، پنج گفت‌وگوی آخر، مجموع خرید، تعداد پیش‌فاکتور و وضعیت مشتری</td></tr>
+<tr><td>مانده حساب</td><td>نوار مالی سپیدار: بدهکار قرمز و بدون‌بدهی سبز (در صورت اتصال سپیدار)</td></tr>
+<tr><td>چه کسی پاپ‌آپ را می‌بیند</td><td>صاحب همان شمارهٔ داخلی؛ مدیر داخلی را روی کارت کاربر می‌گذارد و هر کاربر می‌تواند چند داخلی داشته باشد. کاربرانی که حق دیدن همهٔ تماس‌ها دارند و مدیر ارشد هم پاپ‌آپ را با نام کسی که تماس به او رفته می‌بینند</td></tr>
+<tr><td>شمارهٔ ناشناس</td><td>شماره نشان داده می‌شود با دکمه‌های «ذخیره به‌عنوان مشتری» و «افزودن به دفتر تلفن»؛ مشتری خودکار ساخته نمی‌شود</td></tr>
+<tr><td>تماس خروجی</td><td>با دکمهٔ تماس، ابتدا تلفن خود شما زنگ می‌خورد و بعد مقصد گرفته می‌شود؛ برای مشتری‌هایی که شمارهٔ‌شان از نماینده پنهان است، تماس بدون نمایش شماره برقرار می‌شود</td></tr>
+<tr><td>ثبت سابقهٔ تماس</td><td>ورودی، خروجی، پاسخ داده‌شده، بی‌پاسخ، مشغول و ناموفق با زمان شروع و پایان، مدت، داخلی و شمارهٔ طرف مقابل؛ برای مشتری شناخته‌شده یک فعالیت «تماس» در پرونده‌اش ثبت می‌شود</td></tr>
+<tr><td>گزارش تماس</td><td>دکمهٔ «گزارش» داخل پاپ‌آپ (برای کاربر دارای حق گزارش تماس) که گزارش را در پروندهٔ مشتری می‌نویسد؛ با زدن روی پاپ‌آپ پروندهٔ مشتری باز می‌شود</td></tr>
+<tr><td>آمار تلفن</td><td>تماس‌ها در هر روز و هفته و به تفکیک داخلی؛ گزارش و خروجی CSV تماس‌ها فقط برای مدیر ارشد و مدیرعامل</td></tr>
+<tr><td>تبدیل مکالمه به متن</td><td>با هوش مصنوعی؛ ضبط با تلفن‌خانه است و فایل wav یا mp3 به هورمند می‌رسد (پوشهٔ ضبط‌ها فقط‌خواندنی به هورمند وصل می‌شود یا تلفن‌خانه فایل را می‌فرستد). نیاز به کلید API و نام مدل در تنظیمات پشتیبانی. متن کنار تماس نشان داده می‌شود و خلاصه‌سازی برای یادداشت مشتری هست. فقط کسی که در تماس بوده، کسی که حق دیدن تماس‌های آن مشتری را دارد و مدیر می‌تواند ضبط را بشنود</td></tr>
+<tr><td>شماره‌ها</td><td>تطبیق با ده رقم آخر؛ پیش‌شمارهٔ شهر را مدیر در کنسول می‌گذارد؛ مشتری با چند شماره با هر کدام شناخته می‌شود</td></tr>
+<tr><td>تماس از چند مسیر (ring group، follow-me)</td><td>فقط یک پاپ‌آپ می‌دهد</td></tr>
+<tr><td>تنظیم پاپ‌آپ</td><td>رنگ بر اساس نوع تماس‌گیرنده، زمان ماندن (۱۲۰ ثانیه پیش‌فرض یا تا پایان تماس) و بسته شدن خودکار بعد از پایان تماس</td></tr>
+<tr><td>ابزار راه‌اندازی</td><td>«ضبط رویدادها» (۶۰ ثانیه)، دفتر وضعیت اتصال و «پاپ‌آپ آزمایشی»</td></tr>
+<tr><td>نصب</td><td>روی سرور خود شما، با داکر</td></tr>
+</tbody>
+</table>
+
+<h2>راه‌اندازی</h2>
+<p>روی تلفن‌خانه باید یک کاربر AMI با رمز ساخته شود و دسترسی شبکه‌ای هورمند به آن باز باشد (فایل manager.conf). در هورمند هم برای هر کاربر شمارهٔ داخلی نوشته می‌شود. برای تبدیل مکالمه به متن، پوشهٔ ضبط‌ها یا ارسال فایل هم تنظیم می‌شود.</p>
+
+<h2>قابل تنظیم برای کسب‌وکار شما</h2>
+<table class="tb">
+<thead><tr><th>نیاز</th><th>وضعیت</th></tr></thead>
+<tbody>
+<tr><td>ضبط مکالمه توسط خود هورمند</td><td>با سفارشی‌سازی؛ امروز ضبط با تلفن‌خانه است</td></tr>
+<tr><td>تلفن‌خانه‌های بدون AMI (مثل 3CX و ویپ ابری)</td><td>با سفارشی‌سازی</td></tr>
+<tr><td>پاپ‌آپ بر اساس فروشندهٔ مسئول مشتری</td><td>با سفارشی‌سازی؛ امروز بر اساس شمارهٔ داخلی است</td></tr>
+<tr><td>دکمهٔ ساخت یادآور یا فرصت فروش داخل پاپ‌آپ</td><td>با سفارشی‌سازی؛ بعد از باز کردن پرونده ممکن است</td></tr>
+<tr><td>اپلیکیشن بومی موبایل برای دریافت پاپ‌آپ</td><td>با سفارشی‌سازی؛ امروز از طریق وب‌اپ</td></tr>
+<tr><td>ساخت خودکار مشتری از شمارهٔ ناشناس</td><td>با سفارشی‌سازی؛ امروز با دکمهٔ «ذخیره به‌عنوان مشتری»</td></tr>
+<tr><td>نمایش «آخرین فاکتور» جدا در پاپ‌آپ</td><td>با سفارشی‌سازی</td></tr>
+</tbody>
+</table>
+
+<h2>برای چه کسانی؟</h2>
+<ul>
+<li>مجموعه‌هایی که تلفن‌خانهٔ Issabel یا Asterisk دارند</li>
+<li>تیم‌های فروش و پشتیبانی که با تماس تلفنی کار می‌کنند</li>
+<li>شرکت‌هایی که می‌خواهند مانده حساب مشتری را هنگام تماس ببینند (با <a href="https://hoormandapp.ir/sepidar-guide.html">سپیدار</a>)</li>
+</ul>
+<p>صفحهٔ مرتبط: <a href="https://hoormandapp.ir/anbar.html">نرم‌افزار انبار هورمند</a></p>
+
+<h2>پرسش‌های پرتکرار</h2>
+<h3>پاپ‌آپ تماس هورمند با چه تلفن‌خانه‌ای کار می‌کند؟</h3>
+<p>با Issabel و Asterisk از طریق AMI. تلفن‌خانه‌ای که AMI بدهد (حتی ابری) شرط اتصال را دارد؛ تلفن‌خانه‌های بدون AMI مثل 3CX پشتیبانی نمی‌شوند. FreePBX در مستندات ما ذکر نشده است.</p>
+<h3>آیا هورمند مکالمه را ضبط می‌کند؟</h3>
+<p>نه. ضبط با تلفن‌خانه است و فایل برای تبدیل به متن به هورمند می‌رسد.</p>
+<h3>آیا پاپ‌آپ روی موبایل می‌آید؟</h3>
+<p>در وب‌اپ هورمند بله؛ اپلیکیشن بومی موبایل نداریم.</p>
+<h3>اگر شماره در مشتری‌ها نباشد چه می‌شود؟</h3>
+<p>شماره نشان داده می‌شود با دکمهٔ ذخیره به‌عنوان مشتری؛ مشتری خودکار ساخته نمی‌شود.</p>
+<h3>چه کسی پاپ‌آپ را می‌بیند؟</h3>
+<p>صاحب همان شمارهٔ داخلی، و کاربرانی که حق دیدن همهٔ تماس‌ها دارند.</p>
+<h3>مانده حساب مشتری هم نمایش داده می‌شود؟</h3>
+<p>بله، اگر هورمند به سپیدار وصل باشد: بدهکار قرمز و بدون‌بدهی سبز.</p>
+
+<p><a class="cta" href="https://crm.hoormandapp.ir">دیدن نمایش آزمایشی</a> &nbsp; <a href="tel:03133920" style="font-weight:700"><span dir="ltr" style="unicode-bidi:isolate">۰۳۱ ۳۳ ۹۲۰</span></a></p>
+</div><p class="ofc" style="text-align:center;font-size:13px;font-weight:700;margin:18px 12px;opacity:.9">نشانی رسمی هورمند: <a href="https://hoormandapp.ir/">hoormandapp.ir</a> — تلفن <span dir="ltr" style="unicode-bidi:isolate">۰۳۱ ۳۳ ۹۲۰</span></p>
+</body></html>
